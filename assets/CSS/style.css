@@ -342,30 +342,20 @@ header {
     padding: 2rem;
 }
 
-.book-wrapper {
-    background-color: var(--bs-white);
-    padding: 30px 20px;
-    border-radius: 12px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-    gap: 10px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
 
 .flatpickr-input {
     background-color: white;
     border: 1px solid var(--bs-gray-400);
     border-radius: 6px;
-    width: auto;
+    width: 100%;
     font-size: 1rem;
     outline: none;
 }
 
 .input-group {
     position: relative;
-    flex: 1 1 500px;
-    min-width: 200px;
+    flex: 1 1 100%;
+    min-width: 500px;
 }
 
 .book-button {
@@ -516,12 +506,11 @@ header {
   .blog-info {
     position: absolute;
     bottom: -20px;
-    right: 10px;
+    right: 50px;
     background-color: var(--bs-white);
-    width: 80%;
+    width: 70%;
+    min-width: min-content;
     padding: 20px 20px;
-    min-width: 200px;
-    max-width: 400px;
   }
 
   .blog-info p {
@@ -542,10 +531,8 @@ header {
       background-size: cover;
       height: auto;
       max-height: 600px;
-      padding: 40px 10px;
+      min-height: min-content;
   }
-
-
 
   .footer-links ul li a {
       color: var(--bs-white);
@@ -561,17 +548,28 @@ header {
       transform: translateX(10px);
   }
 
-  .footer-below {
-      margin-top: 2%;
+  .instagram-feed {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
   }
 
-  .social-media a {
+  @media screen and (max-width: 578px) {
+    .instagram-feed {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+  }
+  
+
+  .social-media  a {
       color: var(--bs-white);
       text-decoration: none;
   }
 
   .social-media a i {
       opacity: .5;
+      color: var(--bs-white);
   }
 
   .social-media a:hover i {
