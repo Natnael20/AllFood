@@ -13,11 +13,6 @@ html, body {
     scroll-behavior: smooth;
 }
 
-.container-fluid {
-    padding: 0;
-    margin: 0;
-}
-
 :root {
     --bs-primary: #ff5600;
     --bs-secondary: #212025;
