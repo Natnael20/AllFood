@@ -1,12 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html, body {
+html,
+body {
     height: 100%;
     min-width: 390px;
     width: 100%;
@@ -59,7 +61,7 @@ html, body {
 
 .roll-side-button {
     padding: 15px 45px;
-    border: 1px solid var(--bs-primary );
+    border: 1px solid var(--bs-primary);
     border-radius: 5px;
     position: relative;
     overflow: hidden;
@@ -86,29 +88,34 @@ html, body {
     color: var(--bs-white);
 }
 
-h1,h2,h3,h4,h5,h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-family: "Josefin Sans", sans-serif;
     text-transform: capitalize;
 }
 
-.navbar-nav > .nav-item {
+.navbar-nav>.nav-item {
     padding: 20px 15px;
     margin-right: 10px;
 }
 
-.navbar-nav > .nav-item a {
+.navbar-nav>.nav-item a {
     font-family: "Josefin Sans", sans-serif;
     transition: all .5s ease-in-out;
     color: var(--bs-links);
 }
 
-.navbar-nav > .nav-item a:hover {
+.navbar-nav>.nav-item a:hover {
     color: var(--bs-primary);
 }
 
 
 header {
-    background-image: url("https://preview.colorlib.com/theme/allfood/assets/img/hero/h1_hero.png.webp");
+    background-image: url("https://preview.colorlib.com/theme/allfood/assets/img/hero/h1_hero.jpg");
     background-repeat: no-repeat;
     background-position: right;
     background-size: cover;
@@ -119,9 +126,12 @@ header {
 }
 
 .header-content {
-    animation: slideIn 12s ease-in-out infinite; /* Total duration adjusted */
-    animation-delay: 10s; /* Delay before starting */
-    animation-fill-mode: forwards; /* Keeps the final state of the animation */
+    animation: slideIn 12s ease-in-out infinite;
+    /* Total duration adjusted */
+    animation-delay: 10s;
+    /* Delay before starting */
+    animation-fill-mode: forwards;
+    /* Keeps the final state of the animation */
     margin-top: 5%;
     padding: 20px 20px;
     width: 100%;
@@ -132,14 +142,17 @@ header {
         transform: translateX(-100%);
         opacity: 0;
     }
+
     10% {
         transform: translateX(0);
         opacity: 1;
     }
+
     90% {
         transform: translateX(0);
         opacity: 1;
     }
+
     100% {
         transform: translateX(100%);
         opacity: 0;
@@ -162,7 +175,7 @@ header {
     margin-top: 10%;
 }
 
-.food-taste > h1 {
+.food-taste>h1 {
     font-family: "Josefin Sans", sans-serif;
     font-weight: 700;
     font-size: 3rem;
@@ -313,15 +326,14 @@ header {
 }
 
 
-.about-content > div:nth-child(2) > h1 {
+.about-content>div:nth-child(2)>h1 {
     font-size: 3rem;
     font-family: "Josefin Sans", sans-serif;
 }
 
 .table-container {
     margin-top: 10%;
-    background-image: url("https://preview.colorlib.com/theme/allfood/assets/img/gallery/section_bg04.png.webp");
-    background-position: center;
+    background-color: rgb(246, 244, 241);
     background-repeat: no-repeat;
     background-size: cover;
     padding: 50px 0;
@@ -329,13 +341,14 @@ header {
     max-height: 400px;
     position: relative;
     overflow: hidden;
+    margin-bottom: 10%;
 }
 
 .book-form {
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%,-50%);
+    transform: translate(-50%, -50%);
     width: 100%;
     max-width: 1200px;
     min-width: min-content;
@@ -424,57 +437,60 @@ header {
 
 @media (max-width: 768px) {
     .book-wrapper {
-      flex-direction: column;
-      align-items: stretch;
+        flex-direction: column;
+        align-items: stretch;
     }
-  
+
     .input-group,
     .book-button {
-      width: 100%; /* full width for inputs and button on small screens */
-      flex: none; /* override flex-grow/shrink for consistent width */
+        width: 100%;
+        /* full width for inputs and button on small screens */
+        flex: none;
+        /* override flex-grow/shrink for consistent width */
     }
 
     .input-group input,
-.input-group .flatpickr-input {
-    width: auto;
+    .input-group .flatpickr-input {
+        width: auto;
+    }
 }
-  }
-  .subscription-container {
-    background: url("https://preview.colorlib.com/theme/allfood/assets/img/gallery/section_bg03.png.webp") left no-repeat;
+
+.subscription-container {
+    background: url("https://preview.colorlib.com/theme/allfood/assets/img/gallery/section_bg03.avif") left no-repeat;
     background-size: 120%;
     height: 90vh;
     max-height: 500px;
     position: relative;
     overflow: hidden;
-  }
+}
 
-  .sub-wrapper {
+.sub-wrapper {
     display: flex;
     justify-content: end;
     align-items: center;
     flex-wrap: nowrap;
-  }
+}
 
-  .sub-content {
+.sub-content {
     margin-top: 8%;
-  }
+}
 
-  .sub-input {
+.sub-input {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: nowrap;
     gap: 20px;
-  }
+}
 
-  .subscribe-button .btn {
+.subscribe-button .btn {
     background-color: var(--bs-primary);
     color: var(--bs-white);
     padding: 10px 20px;
     border: none;
-  }
+}
 
-  @media (max-width: 768px) {
+@media (max-width: 768px) {
     .sub-wrapper {
         flex-direction: column;
         align-items: center;
@@ -493,17 +509,17 @@ header {
     .subscribe-button .btn {
         margin-right: 0;
     }
-  }
+}
 
-  .blog-container {
+.blog-container {
     margin-top: 5%;
-  }
+}
 
-  .blog-content {
-     position: relative;
-  }
+.blog-content {
+    position: relative;
+}
 
-  .blog-info {
+.blog-info {
     position: absolute;
     bottom: -20px;
     right: 50px;
@@ -511,68 +527,69 @@ header {
     width: 70%;
     min-width: min-content;
     padding: 20px 20px;
-  }
+}
 
-  .blog-info p {
+.blog-info p {
     font-size: .8rem;
-  }
+}
 
-  .blog-content:hover .blog-info {
+.blog-content:hover .blog-info {
     background-color: var(--bs-primary);
     color: var(--bs-white);
     transition: all .7s ease-in-out;
-  }
+}
 
-  .footer-container {
-      margin-top: 10%;
-      background-image: url("https://preview.colorlib.com/theme/allfood/assets/img/gallery/section_bg02.png.webp");
-      background-repeat: no-repeat;
-      background-position: center;
-      background-size: cover;
-      height: auto;
-      max-height: 600px;
-      min-height: min-content;
-  }
+.footer-container {
+    margin-top: 10%;
+    background-color: rgb(28, 28, 28);
+    background-image: linear-gradient(rgb(35, 35, 35), rgb(23, 23, 23));
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: auto;
+    max-height: 600px;
+    min-height: min-content;
+}
 
-  .footer-links ul li a {
-      color: var(--bs-white);
-      line-height: 3;
-      opacity: .5;
-      text-decoration: none;
-      transition: all 1s ease-in-out;
-  }
+.footer-links ul li a {
+    color: var(--bs-white);
+    line-height: 3;
+    opacity: .5;
+    text-decoration: none;
+    transition: all 1s ease-in-out;
+}
 
-  .footer-links ul li a:hover {
-      color: var(--bs-primary);
-      opacity: 1;
-      transform: translateX(10px);
-  }
+.footer-links ul li a:hover {
+    color: var(--bs-primary);
+    opacity: 1;
+    transform: translateX(10px);
+}
 
-  .instagram-feed {
+.instagram-feed {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 10px;
-  }
+}
 
-  @media screen and (max-width: 578px) {
+@media screen and (max-width: 578px) {
     .instagram-feed {
         display: grid;
         grid-template-columns: 1fr 1fr;
     }
-  }
-  
+}
 
-  .social-media  a {
-      color: var(--bs-white);
-      text-decoration: none;
-  }
 
-  .social-media a i {
-      opacity: .5;
-      color: var(--bs-white);
-  }
+.social-media a {
+    color: var(--bs-white);
+    text-decoration: none;
+}
 
-  .social-media a:hover i {
-      opacity: 1;
-      transition: all .7s ease-in-out;
-  }
+.social-media a i {
+    opacity: .5;
+    color: var(--bs-white);
+}
+
+.social-media a:hover i {
+    opacity: 1;
+    transition: all .7s ease-in-out;
+}
